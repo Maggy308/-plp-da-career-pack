@@ -3,8 +3,8 @@
 ## Interview Details
 
 - **Interview type:** 20-minute data analytics mock interview
-- **Interviewer:** Not recorded
-- **Date:** Not recorded
+- **Interviewers:** Faith Audisa and Fionna Sibora
+- **Date:** 12 July 2026
 - **Format:** Verbal questions; no live coding
 
 ## Questions Discussed
@@ -41,4 +41,3 @@ I need to continue improving how I explain the impact of data-quality issues, ju
 ## Overall Reflection
 
 The mock interview helped me recognise that understanding data concepts is important, but I must also communicate my analytical process and decisions clearly. The feedback on my understanding of data concepts was encouraging. Going forward, I will practise explaining my project from the business problem through data cleaning, analysis, findings, and limitations.
-
