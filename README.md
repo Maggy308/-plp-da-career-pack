@@ -57,7 +57,7 @@ The following files will form part of this career pack:
 ## Contact
 
 - **GitHub:** [github.com/Maggy308](https://github.com/Maggy308)
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:** linkedin.com/in/kibui-wanjiku
 
 ---
 *This portfolio is part of my PLP Data Analytics Career Pack.*
