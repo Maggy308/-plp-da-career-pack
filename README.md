@@ -15,7 +15,8 @@ My background also includes communication, teamwork, attention to detail, and cu
 - **Capstone project:** [Online Retail Data Analysis](https://github.com/Maggy308/plp-capstone-A-Magdaline-Wanjiku)
 - **Selected assignment – Student EDA and Board Report:** [View project](https://github.com/Maggy308/plp-da-a4-student-eda-and-board-report)
 - **Selected assignment – PesaPap Growth Analytics:** [View project](https://github.com/Maggy308/plp-da-a7-pesapap-growth-analytics)
-- **LinkedIn capstone post:** *linkedin.com/in/kibui-wanjiku*
+- **LinkedIn profile:** [View my profile](https://www.linkedin.com/in/kibui-wanjiku-b5336725b/)
+- **LinkedIn capstone post:** Link to be added once the published post URL is available.
 
 ## Featured Project: Online Retail Data Analysis
 
@@ -57,7 +58,7 @@ The following files will form part of this career pack:
 ## Contact
 
 - **GitHub:** [github.com/Maggy308](https://github.com/Maggy308)
-- **LinkedIn:** linkedin.com/in/kibui-wanjiku
+- **LinkedIn:** [linkedin.com/in/kibui-wanjiku-b5336725b](https://www.linkedin.com/in/kibui-wanjiku-b5336725b/)
 
 ---
 *This portfolio is part of my PLP Data Analytics Career Pack.*
