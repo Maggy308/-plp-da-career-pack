@@ -13,7 +13,7 @@ My background also includes communication, teamwork, attention to detail, and cu
 - **GitHub profile:** [Magdaline Wanjiku Kibui](https://github.com/Maggy308)
 - **Pinned repositories:** Visit my [GitHub profile](https://github.com/Maggy308) to view my pinned projects.
 - **Capstone project:** [Online Retail Data Analysis](https://github.com/Maggy308/plp-capstone-A-Magdaline-Wanjiku)
-- **Selected assignment – Student EDA and Board Report:** [View project](https://github.com/Maggy308/plp-da-a4-student-eda-and-board-report)
+- **Selected assignment – Gikomba Stall Analysis:** [View project](https://github.com/Maggy308/-plp-da-a1-gikomba-stall-analysis)
 - **Selected assignment – PesaPap Growth Analytics:** [View project](https://github.com/Maggy308/plp-da-a7-pesapap-growth-analytics)
 - **LinkedIn profile:** [View my profile](https://www.linkedin.com/in/kibui-wanjiku-b5336725b/)
 - **LinkedIn capstone post:** [View my published capstone post](https://lnkd.in/p/e2HEtXAY)
