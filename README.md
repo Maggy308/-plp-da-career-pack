@@ -16,7 +16,7 @@ My background also includes communication, teamwork, attention to detail, and cu
 - **Selected assignment – Student EDA and Board Report:** [View project](https://github.com/Maggy308/plp-da-a4-student-eda-and-board-report)
 - **Selected assignment – PesaPap Growth Analytics:** [View project](https://github.com/Maggy308/plp-da-a7-pesapap-growth-analytics)
 - **LinkedIn profile:** [View my profile](https://www.linkedin.com/in/kibui-wanjiku-b5336725b/)
-- **LinkedIn capstone post:** Link to be added once the published post URL is available.
+- **LinkedIn capstone post:** [View my published capstone post](https://lnkd.in/p/e2HEtXAY)
 
 ## Featured Project: Online Retail Data Analysis
 
