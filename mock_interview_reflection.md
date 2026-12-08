@@ -5,7 +5,7 @@
 - **Interview type:** 20-minute data analytics mock interview
 - **Interviewers:** Faith Audisa and Fionna Sibora
 - **Date:** 12 July 2026
-- **Format:** Verbal questions; no live coding
+- **Format:** Conducted via Zoom and recorded; verbal questions, no live coding
 
 ## Questions Discussed
 
